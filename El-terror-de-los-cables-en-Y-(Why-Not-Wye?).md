@@ -29,3 +29,15 @@ Los anillos del jack están juntos unos a otros, como también lo están las mal
 
 ## Caja de suma estéreo a mono
 La figura 2 muestra el circuito para combinar ambos canales del estéreo a una salida mono. Este montaje se puede realizar con conectores jack de 1/4 o de 1/8. Las apreciaciones respecto a la elección de las resistencias son las mismas que en la figura 1.
+
+## Caja de suma balanceada
+Las figuras 3 y 4 muestran los circuitos y las partes requeridas para construir una caja de suma balanceada. El diseño es una extensión natural del diseño que aparece en la figura 1. Aquí, tanto el positivo (pin2, punta del jack), como el negativo (pin3, anillo del jack) se conectan entre sí a través de su respectiva resistencia. En este caso es muy importante usar resistencias de precisión para garantizar que las propiedades de rechazo de ruido (common-mode rejection) se mantienen.
+
+# Rizando el rizo
+Si además de la señal sumada, quieres obtener las señales sin sumar (aquí usaríamos un cable en Y de la manera tradicional para duplicar una señal) las cosas se complican un poco, pero se puede conseguir. Si lo único que quieres es utilizar la señal sumada, sáltate esta sección.
+
+El problema que surge de usar las tres salidas (las dos originales y la nueva salida sumada) es que la separación de canales (crosstalk) no va a ser óptimo. Esto es que cuando pretendamos escuchar sólamente la copia del canal A, se colará un poco de la señal B. En un mundo perfecto donde las impedancias de salida fuesen idealmente cero, la separación de canales no se degradaría. Sin embargo, mientras tengamos que lidiar con condiciones del mundo real y con impedancias de salida no tan bajas (desde unos 50 ohmios que es lo normal, hasta 600 ohmios que es bastante alto), incluso una baja impedancia de salida de 47 ohmios produce una separación de canales de sólo 27dB. Esto es, la señal no deseada está 27dB por debajo de la señal deseada. (Hablando técnicamente: la señal no deseada, a través del circuito sumador, muestra una resistencia de 1011.3 ohmios intentando llevar una resistencia de 47 ohmios de la señal deseada, produciendo 27dB de crosstalk).
+
+27dB puede parecer no muy problemático. Para tomar perspectiva, la separacion de canales de un sistema de reproducción de discos de vinilo más o menos tiene el mismo crosstalk. Es más o menos la separación de canales que tenían los equipos HiFi domésticos de los años 70.
+
+Sin embargo para sistemas profesionales esto puede no ser suficiente. Incluso aunque aceptemos esta separación de canales, el sistema se podría mejorar si escalamos el valor de las resistencias en un factor de 10. La separación de canales mejoraría de 27 a 46dB. sin embargo, perderíamos la capacidad de manejar cables largos ya que aumenta la impedancia de salida del mezclador. Un límite realístico es que nuestro mezclador puede manejar hasta 3000pF de capacidad. Si usamos cable de 150pF/m, esto nos limitaría a un cable de máximo 20m. Si tu montaje se puede permitir usar cables cortos, considera aumentar los valores de las resistencias para conseguir mejor separación de canales.

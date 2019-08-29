@@ -30,3 +30,27 @@ Hay dos conductores idénticos dentro de un cable balanceado a través del cual 
 Los equipos profesionales cuentan con conexiones balanceadas y los equipos domésticos con no balanceadas. ¿Por qué una guitarra, que es un instrumento profesional, no tiene salida balanceada si es mejor? Porque requeriría electrónica para balancearla, y esto no es deseable porque consume pilas. O requeriría un transformador y esto haría que la señal de salida fuese demasiado baja (poco nivel de salida)
 
 ## ¿Qué ocurre si mezclo equipo balanceado con equipo no balanceado?
+
+Mezclar equipo no balanceado con equipo balanceado simplemente resulta en una conexión no balanceada.
+
+Existen dos posibilidades:
+1. Si el dispositivo de salida tiene una salida no balanceada y lo estás conectando a un equipo con entradas balanceadas, es fácil. Por ejemplo si tu equipo de salida tiene un conector TS (no balanceado) y tu equipo de entrada tiene un conector TRS (balanceado), puedes usar cualquier tipo de cable (TS/TS, TRS/TRS, TS/TRS). Todo funcionará, aunque será una conexión no balanceada en todos los casos. También funcionará con cualquier tipo de conexión tipo RCA/TS, TS/XLR, etc. Consultar la tabla de conexiones.
+
+2. Si tu dispositivo de salida tiene salidas balanceadas y lo estás conectando a un dispositivo con entradas no balanceadas aquí se puede complicar la cosa. Debes de cerciorarte de que el equipo de salida tiene salidas "cortocircuitables" (consultar el manual del aparato). Lo que ocurrirá es que la señal de polaridad invertida se cortocircuitará a la masa, y esto puede alterar el funcionamiento del aparato. Si está preparado para ello podrá funcionar, en otro caso provocará distorsión.
+
+## ¿Qué tiene que ver el "estéreo" en todo esto?
+Casualmente, coincide que el equipo doméstico usa el conector jack TRS para llevar dos señales no balanceadas. Y los equipos profesionales usan el mismo conector jack TRS para llevar una única señal (mono) balanceada.
+En los equipos domésticos esto se ve, sobre todo, en la típica salida de auriculares (ordenadores, teléfonos, reproductores MP3), que es una salida doble no balanceada. Y debe de conectarse a **dos** entradas diferentes (ya vimos que pueden ser balanceadas o no balanceadas, funciona igual).
+
+**Bajo ningún concepto debemos conectar una salida estéreo a **una** entrada balanceada.**
+
+**Tampoco debemos conectar una salida estéreo a **una** entrada no balanceada.**
+
+Para estos dos casos ocurren diferentes problemas:
+1. Conectar una salida estéreo (por ejemplo un reproductor MP3) a una entrada no balanceada: Uno de los canales (será el derecho) se cortocircuitará con masa, posiblemente haciendo dejar de funcionar al canal izquierdo o causando distorsión. El mejor de los casos es que el canal derecho se quede no conectado, y sólo escucharemos el izquierdo, quedándonos sin escuchar la mitad de la música.
+2. Conectar una salida estéreo a una entrada balanceada: Ocurrirá que el equipo receptor restará el canal izquierdo al canal derecho. Escucharemos la diferencia de canales. Esto se traduce en que todo el contenido del sonido que no sea exclusivo de un lado o otro, desaparecerá. El bajo, la batería y la voz, los instrumentos que generalmente aparecen centrados en la mezcla, desaparecerán.
+Cómo 
+
+
+Fuentes: https://www.datapro.net/techinfo/balanced_audio.html
+http://rane.com/note110.html

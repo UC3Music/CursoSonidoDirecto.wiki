@@ -28,3 +28,5 @@ Hay dos conductores idénticos dentro de un cable balanceado a través del cual 
 
 
 Los equipos profesionales cuentan con conexiones balanceadas y los equipos domésticos con no balanceadas. ¿Por qué una guitarra, que es un instrumento profesional, no tiene salida balanceada si es mejor? Porque requeriría electrónica para balancearla, y esto no es deseable porque consume pilas. O requeriría un transformador y esto haría que la señal de salida fuese demasiado baja (poco nivel de salida)
+
+## ¿Qué ocurre si mezclo equipo balanceado con equipo no balanceado?

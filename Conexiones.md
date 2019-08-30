@@ -7,20 +7,20 @@ Si el conector tiene dos contactos, no es balanceada. Si el conector tiene tres 
 Sólo se necesitan dos conductores, uno llevará la señal y el otro es la masa, que se usa como el camino de vuelta para la corriente que llevaba la señal. También se usa para proteger la integridad de la señal proporcionando una protección pasiva para que no entren perturbaciones electromagnéticas en nuestra señal (ruido). Para proteger lo mejor posible, se utiliza cable coaxial.
 La masa también se usa para que ambos equipos (el emisor y receptor) estén al mismo voltaje y no den calambres al usuario.
 Cuanto más largo es el cable, mayores las posibilidades de sufrir ruidos. Hasta 5m de longitud no suele dar problemas.
-
+El formato de presentación más usual es el "jack" TS (_tip-sleeve_, punta-funda) de tamaño 1/4" (6,35mm) para audio profesional, RCA para audio doméstico.
+![](https://github.com/UC3Music/CursoSonidoDirecto/blob/master/FotosWiki/CableTS.PNG)
+_Cable de dos conductores y conector jack TS. Conexión no balanceada._
+![](https://github.com/UC3Music/CursoSonidoDirecto/blob/master/FotosWiki/coaxialaudio.jpg)
+_Cable coaxial de dos conductores. No confundir con cable coaxial para antenas de 50 Ohm/m._
 
 2. ### Balanceada
 Se necesitan tres conductores, dos de ellos llevarán la señal, y el tercero llevará la masa que cumple las mismas funciones que en el caso anterior.
 Hay dos señales y son diferentes. La primera lleva la señal en polaridad normal y la segunda en polaridad invertida. Dicho de otra manera, la segunda señal es una copia de la primera, pero con el voltaje invertido.
 
+El formato de presentación más usual es el conector XLR3 (también llamado Cannon) y el jack TRS (_tip-ring-sleeve_, punta-anillo-funda)
+
 ## ¿Cómo funciona una conexión balanceada?
 Hay dos conductores idénticos dentro de un cable balanceado a través del cual queremos llevar la señal del aparato A al aparato B. Las dos señales son transportadas con la polaridad opuesta. Inevitablemente, cada conductor recoge interferencias. Debido a que cada conductor recibe la misma de interferencia (porque están muy juntos entre sí), cuando el aparato receptor invierte de vuelta la polaridad de la segunda señal, el resultado es que las interferencias se anulan entre ellas.
-
-
-
-## Fuentes de interferencias electromagnéticas:
-1. Equipos de radio (teléfonos, aparatos Bluetooth, equipos inalámbricos, etc.) La solución es alejar los cables de estas fuentes de radiofrecuencia.
-2. Cables de alimentación AC (electricidad doméstica), producen ruido alrededor de ellos. El peor caso posible es llevar un cable de audio en paralelo con un cable de alimentación, aparecerá un ruido de 50 y 100Hz que es la frecuencia de la electricidad doméstica. La solución es distanciarlos si tienen que ir en paralelo. Y si se tienen que cruzar, lo mejor es que lo hagan en perpendicular.
 
 ## Formas de balancear una señal
 1. De manera activa: Se necesita un circuito eléctrico que cree una copia de la señal con la polaridad invertida.
@@ -38,6 +38,7 @@ Existen dos posibilidades:
 
 2. Si tu dispositivo de salida tiene salidas balanceadas y lo estás conectando a un dispositivo con entradas no balanceadas aquí se puede complicar la cosa. Debes de cerciorarte de que el equipo de salida tiene salidas "cortocircuitables" (consultar el manual del aparato). Lo que ocurrirá es que la señal de polaridad invertida se cortocircuitará a la masa, y esto puede alterar el funcionamiento del aparato. Si está preparado para ello podrá funcionar, en otro caso provocará distorsión.
 
+
 ## ¿Qué tiene que ver el "estéreo" en todo esto?
 Casualmente, coincide que el equipo doméstico usa el conector jack TRS para llevar dos señales no balanceadas. Y los equipos profesionales usan el mismo conector jack TRS para llevar una única señal (mono) balanceada.
 En los equipos domésticos esto se ve, sobre todo, en la típica salida de auriculares (ordenadores, teléfonos, reproductores MP3), que es una salida doble no balanceada. Y debe de conectarse a **dos** entradas diferentes (ya vimos que pueden ser balanceadas o no balanceadas, funciona igual).
@@ -51,6 +52,22 @@ Para estos dos casos ocurren diferentes problemas:
 2. Conectar una salida estéreo a una entrada balanceada: Ocurrirá que el equipo receptor restará el canal izquierdo al canal derecho. Escucharemos la diferencia de canales. Esto se traduce en que todo el contenido del sonido que no sea exclusivo de un lado o otro, desaparecerá. El bajo, la batería y la voz, los instrumentos que generalmente aparecen centrados en la mezcla, desaparecerán.
 Cómo 
 
+## Fuentes de interferencias electromagnéticas:
+1. Equipos de radio (teléfonos, aparatos Bluetooth, equipos inalámbricos, etc.) La solución es alejar los cables de estas fuentes de radiofrecuencia.
+2. Cables de alimentación AC (electricidad doméstica), producen ruido alrededor de ellos. El peor caso posible es llevar un cable de audio en paralelo con un cable de alimentación, aparecerá un ruido de 50 y 100Hz que es la frecuencia de la electricidad doméstica. La solución es distanciarlos si tienen que ir en paralelo. Y si se tienen que cruzar, lo mejor es que lo hagan en perpendicular.
+
+## Guía de conexiones.
+![](https://github.com/UC3Music/CursoSonidoDirecto/blob/master/FotosWiki/ConexionesRANE1.png)
+![](https://github.com/UC3Music/CursoSonidoDirecto/blob/master/FotosWiki/ConexionesRANE2.png)
+![](https://github.com/UC3Music/CursoSonidoDirecto/blob/master/FotosWiki/ConexionesRANE3.png)
+
+#### ¿Por qué la masa no está conectada en el extremo final del cable?
+_**If transformer isolation is not an option, special cable assemblies are a last resort.** The key here is to prevent the shield currents from flowing into a unit whose grounding scheme creates ground loops (hum) in the audio path (i.e., most audio equipment)._
+
+_It is true that connecting both ends of the shield is theoretically the best way to interconnect equipment -- though this assumes the interconnected equipment is internally grounded properly. Since most equipment is not internally grounded properly, connecting both ends of the shield is not often practiced, since doing so usually creates noisy interconnections._
+
+_A common solution to these noisy hum and buzz problems involves disconnecting one end of the shield, even though one can not buy off-the-shelf cables with the shield disconnected at one end. The best end to disconnect is the receiving end. If one end of the shield is disconnected, the noisy hum current stops flowing and away goes the hum -- but only at low frequencies. A ground-sending-end-only shield connection minimizes the possibility of high frequency (radio) interference since it prevents the shield from acting as an antenna to the next input. Many reduce this potential RF interference by providing an RF path through a small capacitor (0.1 or 0.01 microfarad ceramic disc) connected from the lifted end of the shield to the chassis. (This is referred to as the "hybrid shield termination" where the sending end is bonded to the chassis and the receiving end is capacitively coupled. See Neutrik's EMC-XLR for example.) The fact that many modern day installers still follow this one-end-only rule with consistent success indicates this and other acceptable solutions to RF issues exist, though the increasing use of digital and wireless technology greatly increases the possibility of future RF problems._
 
 Fuentes: https://www.datapro.net/techinfo/balanced_audio.html
+
 http://rane.com/note110.html

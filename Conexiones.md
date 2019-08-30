@@ -68,6 +68,8 @@ _It is true that connecting both ends of the shield is theoretically the best wa
 
 _A common solution to these noisy hum and buzz problems involves disconnecting one end of the shield, even though one can not buy off-the-shelf cables with the shield disconnected at one end. The best end to disconnect is the receiving end. If one end of the shield is disconnected, the noisy hum current stops flowing and away goes the hum -- but only at low frequencies. A ground-sending-end-only shield connection minimizes the possibility of high frequency (radio) interference since it prevents the shield from acting as an antenna to the next input. Many reduce this potential RF interference by providing an RF path through a small capacitor (0.1 or 0.01 microfarad ceramic disc) connected from the lifted end of the shield to the chassis. (This is referred to as the "hybrid shield termination" where the sending end is bonded to the chassis and the receiving end is capacitively coupled. See Neutrik's EMC-XLR for example.) The fact that many modern day installers still follow this one-end-only rule with consistent success indicates this and other acceptable solutions to RF issues exist, though the increasing use of digital and wireless technology greatly increases the possibility of future RF problems._
 
-Fuentes: https://www.datapro.net/techinfo/balanced_audio.html
+Fuentes:
+
+https://www.datapro.net/techinfo/balanced_audio.html
 
 http://rane.com/note110.html

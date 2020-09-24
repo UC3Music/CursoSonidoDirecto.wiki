@@ -1,3 +1,4 @@
+![](https://github.com/UC3Music/CursoSonidoDirecto/blob/master/FotosWiki/coaxialaudio.jpg)
 # Why Not Wye
 Esto es una traducción, el artículo original en: https://www.rane.com/note109.html
 El artículo original lo han borrado del servidor de rane.com, ahora el documento se puede consultar aquí: https://web.archive.org/web/20140606043742/http://www.rane.com/pdf/ranenotes/Why_Not_Wye.pdf

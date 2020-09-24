@@ -41,16 +41,16 @@ Existen dos posibilidades:
 
 ## ¿Qué tiene que ver el "estéreo" en todo esto?
 Casualmente, coincide que el equipo doméstico usa el conector jack TRS para llevar dos señales no balanceadas. Y los equipos profesionales usan el mismo conector jack TRS para llevar una única señal (mono) balanceada.
-En los equipos domésticos esto se ve, sobre todo, en la típica salida de auriculares (ordenadores, teléfonos, reproductores MP3), que es una salida doble no balanceada. Y debe de conectarse a **dos** entradas diferentes (ya vimos que pueden ser balanceadas o no balanceadas, funciona igual).
+En los equipos domésticos esto se ve, sobre todo, en la típica salida de auriculares (ordenadores, teléfonos, reproductores MP3), que es una salida doble (L+R) no balanceada. Y debe de conectarse a **dos** entradas diferentes (ya vimos que pueden ser balanceadas o no balanceadas, funciona igual).
 
 **Bajo ningún concepto debemos conectar una salida estéreo a **una** entrada balanceada.**
 
 **Tampoco debemos conectar una salida estéreo a **una** entrada no balanceada.**
 
 Para estos dos casos ocurren diferentes problemas:
-1. Conectar una salida estéreo (por ejemplo un reproductor MP3) a una entrada no balanceada: Uno de los canales (será el derecho) se cortocircuitará con masa, posiblemente haciendo dejar de funcionar al canal izquierdo o causando distorsión. El mejor de los casos es que el canal derecho se quede no conectado, y sólo escucharemos el izquierdo, quedándonos sin escuchar la mitad de la música.
+1. Conectar una salida estéreo (por ejemplo un reproductor MP3) a una entrada no balanceada: Uno de los canales (será el derecho) se cortocircuitará con masa, posiblemente haciendo dejar de funcionar el otro canal (el izquierdo) o como poco causando distorsión. El mejor de los casos es que el canal derecho se quede no conectado, y sólo escucharemos el izquierdo, quedándonos sin escuchar la mitad de la música.
 2. Conectar una salida estéreo a una entrada balanceada: Ocurrirá que el equipo receptor restará el canal izquierdo al canal derecho. Escucharemos la diferencia de canales. Esto se traduce en que todo el contenido del sonido que no sea exclusivo de un lado o otro, desaparecerá. El bajo, la batería y la voz, los instrumentos que generalmente aparecen centrados en la mezcla, desaparecerán.
-Cómo 
+Leer https://github.com/UC3Music/CursoSonidoDirecto/wiki/El-terror-de-los-cables-en-Y-(Why-Not-Wye%3F) para aprender más sobre cómo interconectar equipo estéreo a mono.
 
 ## Fuentes de interferencias electromagnéticas:
 1. Equipos de radio (teléfonos, aparatos Bluetooth, equipos inalámbricos, etc.) La solución es alejar los cables de estas fuentes de radiofrecuencia.
@@ -61,7 +61,9 @@ Cómo
 ![](https://github.com/UC3Music/CursoSonidoDirecto/blob/master/FotosWiki/ConexionesRANE2.png)
 ![](https://github.com/UC3Music/CursoSonidoDirecto/blob/master/FotosWiki/ConexionesRANE3.png)
 
-#### ¿Por qué la masa no está conectada en el extremo final del cable?
+#### ¿Por qué algunas veces la masa no está conectada en el extremo final del cable?
+El texto a continuación, en inglés original de 1985, explica por qué antiguamente no se conectaba el extremo final del cable, aunque recientemente, la AES (Audio Engineering Society), ha estandarizado la manera de conectar las masas de los dispositivos, y para hacer un buen apantallamiento habrá que soldar ambos extremos de la malla "shield" del cable. https://www.aes.org/standards/comments/drafts/aes48-xxxx-190121-cfc.pdf (es un borrador pero contiene lo mismo que la norma estandarizada).
+
 _**If transformer isolation is not an option, special cable assemblies are a last resort.** The key here is to prevent the shield currents from flowing into a unit whose grounding scheme creates ground loops (hum) in the audio path (i.e., most audio equipment)._
 
 _It is true that connecting both ends of the shield is theoretically the best way to interconnect equipment -- though this assumes the interconnected equipment is internally grounded properly. Since most equipment is not internally grounded properly, connecting both ends of the shield is not often practiced, since doing so usually creates noisy interconnections._
@@ -72,4 +74,4 @@ Fuentes:
 
 https://www.datapro.net/techinfo/balanced_audio.html
 
-http://rane.com/note110.html
+http://rane.com/note110.html Esta página se ha movido o eliminado. Aquí la captura https://web.archive.org/web/20190330082521/http://rane.com/note110.html

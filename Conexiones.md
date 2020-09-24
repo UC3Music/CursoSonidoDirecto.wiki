@@ -57,6 +57,7 @@ Leer https://github.com/UC3Music/CursoSonidoDirecto/wiki/El-terror-de-los-cables
 2. Cables de alimentación AC (electricidad doméstica), producen ruido alrededor de ellos. El peor caso posible es llevar un cable de audio en paralelo con un cable de alimentación, aparecerá un ruido de 50 y 100Hz que es la frecuencia de la electricidad doméstica. La solución es distanciarlos si tienen que ir en paralelo. Y si se tienen que cruzar, lo mejor es que lo hagan en perpendicular.
 
 ## Guía de conexiones.
+Según el último estándar de la AES (Audio Engineering Society), la malla (shield) debe de ir conectada a ambos lados del cable, en las conexiones balanceadas. https://www.aes.org/standards/comments/drafts/aes48-xxxx-190121-cfc.pdf
 ![](https://github.com/UC3Music/CursoSonidoDirecto/blob/master/FotosWiki/ConexionesRANE1.png)
 ![](https://github.com/UC3Music/CursoSonidoDirecto/blob/master/FotosWiki/ConexionesRANE2.png)
 ![](https://github.com/UC3Music/CursoSonidoDirecto/blob/master/FotosWiki/ConexionesRANE3.png)

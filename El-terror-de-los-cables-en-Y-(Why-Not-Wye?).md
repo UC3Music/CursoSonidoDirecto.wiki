@@ -29,12 +29,16 @@ La figura 1 muestra el circuito requerido para sumar dos fuentes con salida no b
 Según este diseño, la impedancia de entrada es de 1000 ohmios aproxiamadamente, y la impedancia de salida es de 250 ohmios aproximadamente. La impedancia de salida es suficientemente baja como para manejar tiradas largas de cable, incluso siendo un circuito pasivo. La impedancia de entrada de 1000 ohmios es bastante baja y requiere capacidad de trabajo a 600 ohmios por parte del dispositivo de salida, pero esto no debería ser problema para equipo moderno y menos aun para una salida de auriculares o similar.
 
 Los anillos del jack están juntos unos a otros, como también lo están las mallas: sin embargo, los anillos y las mallas no están juntos eléctricamente. Dejar la salida flotante de esta manera hace la caja compatible con cables y sistemas balanceados o no balanceados. Usando cables mono simplemente juntan el anillo con la malla y ahora la caja funciona como una caja de suma no balanceada, mientras que usando cables balanceados adquieres los beneficios de usar el sistema flotante.
+![](https://github.com/UC3Music/CursoSonidoDirecto/blob/master/FotosWiki/SumaFigura1.jpg)
 
 ## Caja de suma estéreo a mono
 La figura 2 muestra el circuito para combinar ambos canales del estéreo a una salida mono. Este montaje se puede realizar con conectores jack de 1/4 o de 1/8. Las apreciaciones respecto a la elección de las resistencias son las mismas que en la figura 1.
+![](https://github.com/UC3Music/CursoSonidoDirecto/blob/master/FotosWiki/SumaFigura2.jpg)
 
 ## Caja de suma balanceada
 Las figuras 3 y 4 muestran los circuitos y las partes requeridas para construir una caja de suma balanceada. El diseño es una extensión natural del diseño que aparece en la figura 1. Aquí, tanto el positivo (pin2, punta del jack), como el negativo (pin3, anillo del jack) se conectan entre sí a través de su respectiva resistencia. En este caso es muy importante usar resistencias de precisión para garantizar que las propiedades de rechazo de ruido (common-mode rejection) se mantienen.
+![](https://github.com/UC3Music/CursoSonidoDirecto/blob/master/FotosWiki/SumaFigura3.jpg)
+![](https://github.com/UC3Music/CursoSonidoDirecto/blob/master/FotosWiki/SumaFigura4.jpg)
 
 # Más opciones para el circuito
 Si además de la señal sumada, quieres obtener las señales sin sumar (aquí usaríamos un cable en Y de la manera tradicional para duplicar una señal) las cosas se complican un poco, pero se puede conseguir. Si lo único que quieres es utilizar la señal sumada, sáltate esta sección.
